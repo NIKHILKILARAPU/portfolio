@@ -1,153 +1,232 @@
-@import url('https://fonts.googleapis.com/css2?family=Gideon+Roman&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gideon+Roman&family=PT+Serif:wght@400;700&family=Roboto:wght@400;700&display=swap');
 
-
-.firstdiv{
-    background-color: rgb(186, 233, 252);
-    width: 65%;
+/* ============================= */
+/* GLOBAL RESET */
+/* ============================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+body {
+    background: #eaeaea;
+    font-family: "PT Serif", serif;
+    padding: 20px;
+}
+
+/* ============================= */
+/* COMMON WRAPPER */
+/* ============================= */
+.firstdiv,
+.seconddiv,
+.thirddiv {
+    width: 65%;
+    margin: auto;
+}
+
+/* ============================= */
+/* FIRST SECTION */
+/* ============================= */
+.firstdiv {
+    background-color: rgb(186, 233, 252);
+    padding: 20px;
+}
+
 .mainheader {
     font-family: "Gideon Roman", serif;
-    font-weight: bolder;
-    font-size: 24;
+    font-size: 24px;
     text-align: center;
-    word-spacing: 4px;
     letter-spacing: 2px;
     color: rgb(180, 34, 58);
 }
+
 .subheader {
-    font-family: "PT Serif", serif;
-    font-weight: 600;
-    font-size: 18;
+    font-size: 18px;
     text-align: center;
-    word-spacing: 2px;
-    letter-spacing: 1px;
     color: rgb(180, 34, 58);
-    margin-top: -20px;
+    margin-top: 6px;
 }
-.qr{
-    margin-top: -15px;
-    margin-left: 25px;
-    width: 100px;
-}
-.headerdiv{
+
+/* Header layout */
+.headerdiv {
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
 }
-.ssclogo{
+
+/* QR */
+.qr {
     width: 100px;
-    margin-left: 190px;
-    
-
-
 }
-.logosub{
-    font-family: "roboto", sans-serif;
-    font-weight: bold;
+
+/* SSC logo block */
+.ssclogo {
+    width: 100px;
+    display: block;
+    margin: auto;
+}
+
+.logosub {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    text-align: center;
     color: rgb(243, 108, 59);
-    font-size: 18;
-    word-spacing: 10;
-    letter-spacing: 2;
-    margin-left: 60px;
+    letter-spacing: 2px;
+    margin-top: 6px;
 }
-.logosubfooter{
-    display: flex;
-    
-}
-.myself{
-    width: 150;
-    margin-top: -20;
-    margin-left: 40px;
-}
-.childid{
-    margin-left: 40px;
+
+.logosubfooter {
+    text-align: center;
     font-weight: bold;
+    font-size: 13px;
 }
-.seconddiv{
+
+/* Photo */
+.myself {
+    width: 120px;
+    height: 150px;
+    object-fit: cover;
+    border: 1px solid #000;
+}
+
+.childid {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 6px;
+    font-size: 13px;
+}
+
+/* ============================= */
+/* SECOND SECTION */
+/* ============================= */
+.seconddiv {
     background-color: rgb(254, 225, 235);
-    margin-top: -20;
-    border-top: 1px solid rgb(198, 47, 103) ;
-    width: 65%;
-    border-bottom: 1px solid  rgb(198, 47, 103);
+    border-top: 1px solid rgb(198, 47, 103);
+    border-bottom: 1px solid rgb(198, 47, 103);
+    padding: 20px;
 }
-.lefty{
+
+.seconddiv p {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.lefty {
     color: rgb(231, 48, 109);
-    font-weight: 2;
     margin-left: 20px;
 }
-.righty{
+
+.righty {
     font-weight: bold;
     margin-left: 10px;
 }
-tr{
-    border: none;
-    
-}
-td{
-    font-weight: bold;
-    text-align: center;
-}
-.thirddiv{
-    background-color:rgb(186, 233, 252) ;
-    margin-top: -16px;
-    width: 65%;
-}
-.thirddiv_header{
-    padding-top: 5px;
-    text-align: center;
-    color: rgb(180, 34, 58) ;
-    font-weight: bold;
-}
-.marks_table{
-    border: 2px solid rgb(198, 47, 103);
-    width: 95%;
-    border-collapse: collapse;
-    height: 100%;
-    row-gap: 2px;
-    margin-left: 20px;
-    
-    
-    
 
+/* ============================= */
+/* TABLES */
+/* ============================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
 }
-.mrksrow{
-    background-color:  rgb(254, 225, 235);
-    border: 1px solid  rgb(254, 225, 235);
-    
-    
-}
-td{
-    
-}
-.molesdiv{
-    background-color:  rgb(251, 200, 217);
-    margin-top: 2px;
-    border: 1px solid rgb(198, 47, 103);
-    height: 15%;
-    width: 95%;
-    margin-left: 20px;
-}
-.signarea{
-    color:rgb(198, 47, 103) ;
+
+td {
+    padding: 6px;
+    font-size: 14px;
+    text-align: center;
     font-weight: bold;
-    margin-left: 20px;
-    margin-top: 90px;
-    
 }
-#a{
-    margin-top: -20px;
+
+tr td:first-of-type {
+    color: rgb(231, 48, 109);
 }
-#b{
-    margin-top: -10px;
-    word-spacing: 5px;
+
+/* ============================= */
+/* THIRD SECTION */
+/* ============================= */
+.thirddiv {
+    background-color: rgb(186, 233, 252);
+    padding: 20px;
 }
-.footer{
+
+.thirddiv_header {
+    text-align: center;
+    color: rgb(180, 34, 58);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Marks table */
+.marks_table {
+    border: 2px solid rgb(198, 47, 103);
+    width: 100%;
+}
+
+.mrksrow {
+    background-color: rgb(254, 225, 235);
+}
+
+/* Identification marks */
+.molesdiv {
+    background-color: rgb(251, 200, 217);
+    border: 1px solid rgb(198, 47, 103);
+    padding: 10px;
+    margin-top: 10px;
+}
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+.footer {
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
 }
-tr td:first-of-type{
-    color: rgb(231, 48, 109) ;
+
+.signarea {
+    color: rgb(198, 47, 103);
+    font-weight: bold;
+    font-size: 14px;
 }
-.qr2{
-    width: 100px;
-    margin-top: 50px;
-    height: 100px;
-    margin-left: 110px;
+
+.qr2 {
+    width: 90px;
+    height: 90px;
+}
+
+/* ============================= */
+/* MOBILE RESPONSIVE */
+/* ============================= */
+@media (max-width: 768px) {
+
+    .firstdiv,
+    .seconddiv,
+    .thirddiv {
+        width: 100%;
+    }
+
+    .headerdiv {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .myself {
+        margin: auto;
+    }
 }
